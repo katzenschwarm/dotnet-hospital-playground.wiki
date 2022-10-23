@@ -8,9 +8,9 @@
 - Work on .Net Developer path, based on the "Hospital" project
 
 # Sessions
-15 Oct / Architecture Introduction
-23 Oct / .Net Introduction
-29 Oct / Asp.Net Core Basics, Entity Framework Basics
+* 15 Oct / Architecture Introduction
+* 23 Oct / .Net Introduction
+* 29 Oct / Asp.Net Core Basics, Entity Framework Basics
 - REST API
 - Middlewares
 - Filters & Attributes
