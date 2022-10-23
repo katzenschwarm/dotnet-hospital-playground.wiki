@@ -10,6 +10,7 @@
 # Sessions
 * 15 Oct / Architecture Introduction
 * 23 Oct / .Net Introduction
+  - Read [Asp.Net Core Start Guide](https://learn.microsoft.com/en-us/aspnet/core/tutorials/first-web-api?view=aspnetcore-7.0&tabs=visual-studio)
 * 29 Oct / Asp.Net Core Basics, Entity Framework Basics
   - REST API
   - Middlewares
