@@ -11,10 +11,10 @@
 * 15 Oct / Architecture Introduction
 * 23 Oct / .Net Introduction
 * 29 Oct / Asp.Net Core Basics, Entity Framework Basics
-- REST API
-- Middlewares
-- Filters & Attributes
-- App Settings & Configuration
-- Authentication
-- Swagger
-- EF Code First + Migrations + DbContext
+  - REST API
+  - Middlewares
+  - Filters & Attributes
+  - App Settings & Configuration
+  - Authentication
+  - Swagger
+  - EF Code First + Migrations + DbContext
