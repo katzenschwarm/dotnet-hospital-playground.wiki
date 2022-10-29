@@ -21,3 +21,18 @@
   - Authentication
   - Swagger
   - EF Code First + Migrations + DbContext
+* 5 Oct / Asp.Net Core Basics, EF Basics
+  1. Setup DI
+  2. Setup AutoMapper
+  3. App Settings & Configuration
+  4. Middlewares + Filters & Attributes
+  5. REST API (Controllers + Versions + Responses)
+  6. Setup authentication & Authorization
+
+  HW:
+  1. Cleanup entities + split by services, repositories, controllers
+  2. Try make Migrations in separate project (home work?)
+
+  EF:
+  `dotnet ef migrations add InitialCreate --project HMS.WebApi`
+  `dotnet ef database update --project HMS.WebApi`
