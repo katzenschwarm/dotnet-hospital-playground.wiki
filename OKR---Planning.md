@@ -29,7 +29,7 @@
   5. REST API (Controllers + Versions + Responses)
   6. Setup authentication & Authorization
 
-  HW:
+  Homework:
   1. Cleanup entities + split by services, repositories, controllers
   2. Try make Migrations in separate project (home work?)
 
