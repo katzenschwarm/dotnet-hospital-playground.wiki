@@ -34,5 +34,5 @@
   2. Try make Migrations in separate project (home work?)
 
   EF:
-  `dotnet ef migrations add InitialCreate --project HMS.WebApi`
-  `dotnet ef database update --project HMS.WebApi`
+  - `dotnet ef migrations add InitialCreate --project HMS.WebApi`
+  - `dotnet ef database update --project HMS.WebApi`
