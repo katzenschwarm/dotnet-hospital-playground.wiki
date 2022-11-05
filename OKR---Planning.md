@@ -38,7 +38,8 @@
   - `dotnet ef database update --project HMS.WebApi`
 
 * 12 Nov / Asp.Net Core Basics, EF Basics
-  1. App Settings & Configuration
-  2. Middlewares + Filters & Attributes
-  3. REST API (Controllers + Versions + Responses)
-  4. Setup authentication & Authorization
+  1. @muha2399 -> prepare Entities
+  2. App Settings & Configuration
+  3. Middlewares + Filters & Attributes
+  4. REST API (Controllers + Versions + Responses)
+  5. Setup authentication & Authorization
