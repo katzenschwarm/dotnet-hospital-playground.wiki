@@ -21,7 +21,7 @@
   - Authentication
   - Swagger
   - EF Code First + Migrations + DbContext
-* 5 Oct / Asp.Net Core Basics, EF Basics
+* 5 Nov / Asp.Net Core Basics, EF Basics
   1. Setup DI
   2. Setup AutoMapper
   3. App Settings & Configuration
@@ -36,3 +36,9 @@
   EF:
   - `dotnet ef migrations add InitialCreate --project HMS.WebApi`
   - `dotnet ef database update --project HMS.WebApi`
+
+* 12 Nov / Asp.Net Core Basics, EF Basics
+  1. App Settings & Configuration
+  2. Middlewares + Filters & Attributes
+  3. REST API (Controllers + Versions + Responses)
+  4. Setup authentication & Authorization
